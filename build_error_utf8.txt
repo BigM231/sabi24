@@ -1,0 +1,314 @@
+﻿
+> sabi24@0.1.0 lint
+> eslint
+
+
+C:\Users\user\Downloads\DipNova\sabi24\scripts\migrate-theme.js
+  1:12  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:14  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\content\calendar\page.tsx
+    3:20  warning  'useEffect' is defined but never used         @typescript-eslint/no-unused-vars
+  130:23  warning  'dayInfo' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\content\create\page.tsx
+  79:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\content\create\page.tsx:79:5
+  77 |
+  78 |   useEffect(() => {
+> 79 |     setIsOnline(navigator.onLine);
+     |     ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  80 |     const handleOnline = () => setIsOnline(true);
+  81 |     const handleOffline = () => setIsOnline(false);
+  82 |     window.addEventListener("online", handleOnline);  react-hooks/set-state-in-effect
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\content\dashboard\page.tsx
+  186:46  warning  'setCurrentMonth' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  236:36  error    Unexpected any. Specify a different type              @typescript-eslint/no-explicit-any
+  264:44  error    Unexpected any. Specify a different type              @typescript-eslint/no-explicit-any
+  280:17  error    Unexpected any. Specify a different type              @typescript-eslint/no-explicit-any
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\content\platforms\page.tsx
+  22:46  warning  'isGenerating' is assigned a value but never used   @typescript-eslint/no-unused-vars
+  22:60  warning  'setGenerating' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\home\page.tsx
+  45:72  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\trader\dashboard\page.tsx
+  79:6  warning  React Hook useCallback has a missing dependency: 'setDebtCount'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\trader\debts\page.tsx
+    5:50  warning  'ChevronDown' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+    5:63  warning  'Check' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+   28:46  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-explicit-any
+   58:59  error    Error: Cannot call impure function during render
+
+`Date.now` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\trader\debts\page.tsx:58:59
+  56 |
+  57 |   const getStatus = (dueDate: string) => {
+> 58 |     const days = Math.ceil((new Date(dueDate).getTime() - Date.now()) / 86400000);
+     |                                                           ^^^^^^^^^^ Cannot call impure function
+  59 |     if (days < 0) return { category: 'overdue', label: `${Math.abs(days)} days overdue!`, color: 'danger', icon: '≡ƒö┤' };
+  60 |     if (days <= 7) return { category: 'week', label: `Due in ${days} days`, color: 'warning', icon: '≡ƒƒí' };
+  61 |     return { category: 'future', label: `Due in ${days} days`, color: 'sabi-green', icon: '≡ƒƒó' };  react-hooks/purity
+   66:40  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-explicit-any
+  325:57  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-explicit-any
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\trader\expenses\page.tsx
+  30:38  warning  'todayExpenseTotal' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      @typescript-eslint/no-unused-vars
+  89:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\trader\expenses\page.tsx:89:5
+  87 |
+  88 |   useEffect(() => {
+> 89 |     fetchData();
+     |     ^^^^^^^^^ Avoid calling setState() directly within an effect
+  90 |   }, [fetchData]);
+  91 |
+  92 |   const handleInput = (digit: string) => {  react-hooks/set-state-in-effect
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\trader\insights\page.tsx
+    4:92  warning  'Lightbulb' is defined but never used     @typescript-eslint/no-unused-vars
+  163:63  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\trader\inventory\page.tsx
+    7:68  warning  'Check' is defined but never used         @typescript-eslint/no-unused-vars
+   51:16  warning  'err' is defined but never used           @typescript-eslint/no-unused-vars
+   75:32  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   76:33  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   77:33  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   96:30  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  148:57  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  148:65  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  227:45  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\trader\reports\page.tsx
+   45:11   error  'startDate' is never reassigned. Use 'const' instead             prefer-const
+  212:65   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  239:272  error  Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(app)\trader\sell\page.tsx
+   3:31  warning  'useRef' is defined but never used                    @typescript-eslint/no-unused-vars
+  29:10  warning  'currencyCode' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  29:24  warning  'setCurrencyCode' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  55:16  warning  'err' is defined but never used                       @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(auth)\forgot-password\page.tsx
+  58:94  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  68:51  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(auth)\login\page.tsx
+  172:14  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(auth)\reset-password\page.tsx
+  4:8   warning  'Link' is defined but never used       @typescript-eslint/no-unused-vars
+  5:10  warning  'ArrowLeft' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(auth)\signup\page.tsx
+  42:13  warning  'data' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(marketing)\about\page.tsx
+  32:69  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  32:74  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  32:82  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  32:90  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  40:18  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  40:39  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  40:63  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(marketing)\contact\page.tsx
+  64:86  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(marketing)\install\page.tsx
+    1:20  warning  'MonitorSmartphone' is defined but never used                    @typescript-eslint/no-unused-vars
+  119:93  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\(marketing)\terms\page.tsx
+  31:50  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  33:24  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  34:24  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  42:62  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  72:53  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  80:23  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\admin\ai\page.tsx
+    5:3   warning  'Brain' is defined but never used         @typescript-eslint/no-unused-vars
+    7:3   warning  'BarChart2' is defined but never used     @typescript-eslint/no-unused-vars
+    7:26  warning  'PieChartIcon' is defined but never used  @typescript-eslint/no-unused-vars
+   10:3   warning  'BarChart' is defined but never used      @typescript-eslint/no-unused-vars
+   10:13  warning  'Bar' is defined but never used           @typescript-eslint/no-unused-vars
+   14:10  warning  'motion' is defined but never used        @typescript-eslint/no-unused-vars
+   19:36  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  140:47  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  155:53  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  173:42  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  173:47  warning  'i' is defined but never used             @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\admin\analytics\page.tsx
+    5:33  warning  'ArrowRight' is defined but never used    @typescript-eslint/no-unused-vars
+    6:3   warning  'Filter' is defined but never used        @typescript-eslint/no-unused-vars
+    6:21  warning  'ChevronRight' is defined but never used  @typescript-eslint/no-unused-vars
+    7:11  warning  'UserMinus' is defined but never used     @typescript-eslint/no-unused-vars
+   16:36  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   91:49  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  169:26  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  173:26  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\admin\errors\page.tsx
+   5:23  warning  'ExternalLink' is defined but never used  @typescript-eslint/no-unused-vars
+   6:3   warning  'Search' is defined but never used        @typescript-eslint/no-unused-vars
+   6:11  warning  'Filter' is defined but never used        @typescript-eslint/no-unused-vars
+   6:28  warning  'ArrowRight' is defined but never used    @typescript-eslint/no-unused-vars
+   7:16  warning  'Chrome' is defined but never used        @typescript-eslint/no-unused-vars
+   7:24  warning  'Smartphone' is defined but never used    @typescript-eslint/no-unused-vars
+  11:33  warning  'Cell' is defined but never used          @typescript-eslint/no-unused-vars
+  27:36  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\admin\feedback\page.tsx
+   5:3   warning  'MessageSquare' is defined but never used  @typescript-eslint/no-unused-vars
+   5:24  warning  'MapPin' is defined but never used         @typescript-eslint/no-unused-vars
+   5:32  warning  'Calendar' is defined but never used       @typescript-eslint/no-unused-vars
+   6:30  warning  'Clock' is defined but never used          @typescript-eslint/no-unused-vars
+   6:37  warning  'Search' is defined but never used         @typescript-eslint/no-unused-vars
+   7:3   warning  'Filter' is defined but never used         @typescript-eslint/no-unused-vars
+   7:20  warning  'Smile' is defined but never used          @typescript-eslint/no-unused-vars
+   7:27  warning  'Frown' is defined but never used          @typescript-eslint/no-unused-vars
+   7:39  warning  'Trash2' is defined but never used         @typescript-eslint/no-unused-vars
+  49:86  error    Unexpected any. Specify a different type   @typescript-eslint/no-explicit-any
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\admin\page.tsx
+   6:17  warning  'MapPin' is defined but never used        @typescript-eslint/no-unused-vars
+   7:3   warning  'BarChart' is defined but never used      @typescript-eslint/no-unused-vars
+   7:21  warning  'ShoppingBag' is defined but never used   @typescript-eslint/no-unused-vars
+  10:3   warning  'LineChart' is defined but never used     @typescript-eslint/no-unused-vars
+  10:14  warning  'Line' is defined but never used          @typescript-eslint/no-unused-vars
+  33:17  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\admin\users\page.tsx
+   5:3   warning  'Users' is defined but never used            @typescript-eslint/no-unused-vars
+   7:36  warning  'ChevronDown' is defined but never used      @typescript-eslint/no-unused-vars
+   8:3   warning  'UserCheck' is defined but never used        @typescript-eslint/no-unused-vars
+   8:14  warning  'UserX' is defined but never used            @typescript-eslint/no-unused-vars
+   8:21  warning  'ExternalLink' is defined but never used     @typescript-eslint/no-unused-vars
+  10:18  warning  'AnimatePresence' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\api\admin\ai\route.ts
+  29:19  warning  'languages' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\api\admin\errors\route.ts
+  35:37  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  47:12  warning  'err' is defined but never used           @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\api\admin\feedback\route.ts
+  30:12  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+  49:12  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\api\errors\route.ts
+  14:12  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\not-found.tsx
+  20:23  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  20:44  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  36:38  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  36:81  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\offline\page.tsx
+  21:52   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  23:18   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  70:54   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  75:37   error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  75:206  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Users\user\Downloads\DipNova\sabi24\src\app\onboarding\page.tsx
+   13:10   warning  'userIpCountry' is assigned a value but never used               @typescript-eslint/no-unused-vars
+  168:70   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  232:47   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  263:62   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  267:64   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  273:15   error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  273:277  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  286:63   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\user\Downloads\DipNova\sabi24\src\components\app\TopBar.tsx
+  3:8  warning  'Link' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\components\shared\DynamicPrice.tsx
+  15:20  warning  'loading' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\components\shared\ThemeToggle.tsx
+  11:19  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\user\Downloads\DipNova\sabi24\src\components\shared\ThemeToggle.tsx:11:19
+   9 |   const [mounted, setMounted] = useState(false);
+  10 |
+> 11 |   useEffect(() => setMounted(true), []);
+     |                   ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  12 |   if (!mounted) return null;
+  13 |
+  14 |   return (  react-hooks/set-state-in-effect
+
+C:\Users\user\Downloads\DipNova\sabi24\src\components\trader\SyncIndicator.tsx
+  11:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\user\Downloads\DipNova\sabi24\src\components\trader\SyncIndicator.tsx:11:5
+   9 |
+  10 |   useEffect(() => {
+> 11 |     setIsOnline(navigator.onLine);
+     |     ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  12 |     const handleOnline = () => setIsOnline(true);
+  13 |     const handleOffline = () => setIsOnline(false);
+  14 |     window.addEventListener('online', handleOnline);  react-hooks/set-state-in-effect
+
+C:\Users\user\Downloads\DipNova\sabi24\src\lib\analytics\error-reporter.ts
+  20:12  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\user\Downloads\DipNova\sabi24\src\lib\analytics\track.ts
+  3:75  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\user\Downloads\DipNova\sabi24\src\lib\hooks\useBackgroundSync.ts
+  24:39  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  24:87  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\user\Downloads\DipNova\sabi24\src\lib\offline\store.ts
+    8:12  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   13:12  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   18:12  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   22:12  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   26:12  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   31:12  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   39:17  warning  'oldVersion' is defined but never used    @typescript-eslint/no-unused-vars
+   67:41  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   86:56  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  101:34  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+Γ£û 151 problems (83 errors, 68 warnings)
+  1 error and 0 warnings potentially fixable with the `--fix` option.
+

@@ -1,0 +1,379 @@
+{
+  "app": "Sabi24",
+  "tagline": "Sabi Your Business",
+  "version": "1.0",
+  "description": "4-month structured content calendar training data for Sabi24's SME Content Engine. Based on the proven Elevate Your Professional Presence program with 84 days of tested content themes.",
+  "total_months": 4,
+  "total_days": 84,
+
+  "calendar_structure": {
+    "cycle_length_days": 21,
+    "weeks_per_cycle": 3,
+    "week_themes": {
+      "week_1": "Foundation & Authority",
+      "week_2": "Engagement & Community Building",
+      "week_3": "Value & Conversion"
+    },
+    "monthly_progression": {
+      "month_1": "Foundation — Establish identity, build authority, create community",
+      "month_2": "Elevation — Deepen storytelling, evolve conversations, strengthen positioning",
+      "month_3": "Influence — Thought leadership, depth, demand creation",
+      "month_4": "Authority to Trust to Demand — Become unavoidable"
+    }
+  },
+
+  "posting_rules": [
+    "Adapt content to specific niche and target audience",
+    "Use visuals (images, videos) to enhance posts",
+    "Use sharp personal images so you become a familiar face",
+    "Engage with community — respond to comments and DMs",
+    "Conversational tone — NOT authoritative",
+    "Clear call to action at the end of every post",
+    "Like your own post and leave 3-5 comments immediately after posting",
+    "Format with one white space between sentences",
+    "Cut the fluff — don't make posts longer than needed",
+    "Be authentic — show personality, write how you talk",
+    "Connect with active users — DM new connections to say hello",
+    "Comment meaningfully — NOT great share or great post",
+    "Pace yourself and trust the process"
+  ],
+
+  "hook_templates": {
+    "contrarian": {
+      "name": "The Contrarian",
+      "formula": "[Common belief] won't [expected outcome]. [Your approach] will.",
+      "proven_engagement_rate": "16.7%",
+      "best_for": "Sparking debate, thought leadership, high comments",
+      "platform_fit": ["linkedin", "twitter", "tiktok", "whatsapp"]
+    },
+    "vulnerable": {
+      "name": "The Vulnerable Opener",
+      "formula": "The worst [experience] in my [business/career] became my biggest [lesson/breakthrough].",
+      "proven_engagement_rate": "21.8%",
+      "best_for": "Building trust, deep engagement, community connection",
+      "platform_fit": ["linkedin", "facebook", "instagram", "tiktok", "whatsapp"]
+    },
+    "in_the_moment": {
+      "name": "The In-The-Moment",
+      "formula": "It's [time]. [Sensory detail]. I'm [action] and [emotion].",
+      "proven_engagement_rate": "7.7%",
+      "best_for": "Shareability, reposts, emotional connection",
+      "platform_fit": ["linkedin", "instagram", "tiktok", "whatsapp"]
+    },
+    "milestone": {
+      "name": "The Milestone",
+      "formula": "[Timeframe], I wasn't just [expected]. I was [unexpected achievement].",
+      "proven_engagement_rate": "9.3%",
+      "best_for": "Reach, new followers, authority building",
+      "platform_fit": ["linkedin", "facebook", "instagram", "whatsapp"]
+    },
+    "hard_lesson": {
+      "name": "The Hard Lesson",
+      "formula": "I spent [time/money] learning [thing] the hard way. Here's what I wish someone told me.",
+      "proven_engagement_rate": "14.2%",
+      "best_for": "Educational value, saves/bookmarks, authority",
+      "platform_fit": ["linkedin", "twitter", "instagram", "whatsapp"]
+    }
+  },
+
+  "learning_milestones": {
+    "7_posts": "Start identifying optimal posting times for this user",
+    "14_posts": "Begin weighting hook templates based on performance data",
+    "21_posts": "Generate first Performance Report — top hook, best day, best time, best CTA",
+    "30_posts": "Build Voice Profile from user edits — match their natural writing style",
+    "42_posts": "Adaptive Mode — calendar auto-adjusts emphasis based on what works",
+    "63_posts": "Predictive Mode — confidence scores on posts before publishing",
+    "84_posts": "Full Intelligence Mode — Sabi24 knows voice, audience, and patterns"
+  },
+
+  "months": [
+    {
+      "month": 1,
+      "title": "Foundation",
+      "subtitle": "For New Users",
+      "target_user": "First-time user, starting from scratch on social media",
+      "weeks": [
+        {
+          "week": 1,
+          "theme": "Foundation and Authority",
+          "days": [
+            {
+              "day": 1,
+              "weekday": "Monday",
+              "theme": "Challenge Introduction",
+              "instructions": [
+                "Introduce yourself and why you decided to start showing up online",
+                "Clearly articulate the goals you want to achieve in the next 21 days",
+                "Encourage your community on the need to take responsibility for their growth"
+              ],
+              "sample_cta": "What are you hoping to achieve over the next 21 days?",
+              "hook_type_suggested": "milestone",
+              "content_pillar": "personal_development",
+              "goal": "community_building"
+            },
+            {
+              "day": 2,
+              "weekday": "Tuesday",
+              "theme": "Professional Journey Introduction",
+              "instructions": [
+                "Introduce yourself and your professional journey",
+                "Explain why you are on this platform — establish authority, provide value, grow your business, build your network"
+              ],
+              "sample_cta": "Why are you here, and what are you working toward this season?",
+              "hook_type_suggested": "milestone",
+              "content_pillar": "authority",
+              "goal": "community_building"
+            },
+            {
+              "day": 3,
+              "weekday": "Wednesday",
+              "theme": "Personal Story + Professional Lesson",
+              "instructions": [
+                "Share a personal story related to your professional life",
+                "Highlight a challenge you overcame — how you overcame it and lessons learned",
+                "OR: A time you saved the day or helped others overcome challenges",
+                "OR: A client's story of struggle (with permission) and how you helped"
+              ],
+              "sample_cta": "Has anything similar happened to you? How did you handle it?",
+              "hook_type_suggested": "vulnerable",
+              "content_pillar": "storytelling",
+              "goal": "engagement"
+            },
+            {
+              "day": 4,
+              "weekday": "Thursday",
+              "theme": "Define Your Niche / Expertise",
+              "instructions": [
+                "Define your niche or expertise",
+                "What can you offer your audience?",
+                "Explain why your knowledge is valuable",
+                "Articulate your unique value proposition — why should anyone care?",
+                "Why is your service different from 1000s of others?"
+              ],
+              "sample_cta": "What specific challenge are you currently trying to solve in your business?",
+              "hook_type_suggested": "contrarian",
+              "content_pillar": "authority",
+              "goal": "conversion"
+            },
+            {
+              "day": 5,
+              "weekday": "Friday",
+              "theme": "Share Niche Expertise",
+              "instructions": [
+                "Share valuable content related to your niche — a tip, insight, or resource",
+                "Showcase your authority by answering a common question in your field",
+                "Can include a statistic on a trending topic — keep it entertaining"
+              ],
+              "sample_cta": "Which part of this insight resonates with you the most?",
+              "hook_type_suggested": "hard_lesson",
+              "content_pillar": "education",
+              "goal": "engagement"
+            },
+            {
+              "day": 6,
+              "weekday": "Saturday",
+              "theme": "Personal Story Linked to Pillars",
+              "instructions": [
+                "Share a personal story (past or present) — lesson must link to your content pillars",
+                "Talk about a challenge and how you overcame it",
+                "OR: A costly mistake and what you would do differently now"
+              ],
+              "sample_cta": "What is one lesson you learned the hard way?",
+              "hook_type_suggested": "vulnerable",
+              "content_pillar": "storytelling",
+              "goal": "community_building"
+            },
+            {
+              "day": 7,
+              "weekday": "Sunday",
+              "theme": "Gratitude Post",
+              "instructions": [
+                "Celebrate a small win or milestone in your professional life",
+                "Celebrate the progress you have made in one week of consistency",
+                "OR: Faith-based post — does your faith play a role in your business?"
+              ],
+              "sample_cta": "What's one thing you're grateful for this week?",
+              "hook_type_suggested": "milestone",
+              "content_pillar": "gratitude",
+              "goal": "community_building"
+            }
+          ]
+        },
+        {
+          "week": 2,
+          "theme": "Engagement and Community Building",
+          "days": [
+            {"day": 8, "weekday": "Monday", "theme": "Motivational (Niche-Tied)", "instructions": ["Share a motivational quote or story that inspires you", "Highlight the core values you live by", "Tie it back to your content pillars — NOT generic motivation"], "sample_cta": "Which value guides your decisions the most?", "hook_type_suggested": "in_the_moment", "content_pillar": "values", "goal": "engagement"},
+            {"day": 9, "weekday": "Tuesday", "theme": "Educational / Authority", "instructions": ["Educational post — focus on ONE lesson, don't overcomplicate", "Ask if a 5-year-old would understand. De-jargonize, cut the fluff", "OR: Publish an article or newsletter in your area of authority"], "sample_cta": "Should I expand on this in a full article?", "hook_type_suggested": "hard_lesson", "content_pillar": "education", "goal": "authority"},
+            {"day": 10, "weekday": "Wednesday", "theme": "Thought-Provoking Question / Poll", "instructions": ["Ask a thought-provoking question related to your niche", "Encourage discussion and engagement", "OR: Start a poll on a topic of interest", "OR: Write behind-the-scenes of your work — daily routine, productivity"], "sample_cta": "How do you stay productive on tough days?", "hook_type_suggested": "contrarian", "content_pillar": "engagement", "goal": "engagement"},
+            {"day": 11, "weekday": "Thursday", "theme": "Creator Appreciation", "instructions": ["Choose a creator or person in your industry you admire", "Write an appreciation post highlighting what inspires you", "Community-building strategy that diversifies your network"], "sample_cta": "Who is one creator you think more people should follow?", "hook_type_suggested": "milestone", "content_pillar": "community", "goal": "community_building"},
+            {"day": 12, "weekday": "Friday", "theme": "Vulnerability Story", "instructions": ["Personal story — something you overcame or a lesson learned", "Community building through vulnerability", "Talk about a pain you have overcome — vulnerability draws community in"], "sample_cta": "What is one challenge you overcame recently?", "hook_type_suggested": "vulnerable", "content_pillar": "storytelling", "goal": "community_building"},
+            {"day": 13, "weekday": "Saturday", "theme": "Re-Introduce Yourself", "instructions": ["Re-introduce yourself", "Share a personal interest or hobby outside of work", "Your community needs to know you before they trust you"], "sample_cta": "What's one thing people don't know about you?", "hook_type_suggested": "in_the_moment", "content_pillar": "personal", "goal": "community_building"},
+            {"day": 14, "weekday": "Sunday", "theme": "Gratitude + Weekly Reflection", "instructions": ["Celebrate a small win or milestone", "Highlight lessons learnt and challenges overcome", "Celebrate wins — thank community for support", "OR: Reflect — what went well? What to improve? What lessons?"], "sample_cta": "What was the highlight of your week?", "hook_type_suggested": "milestone", "content_pillar": "gratitude", "goal": "community_building"}
+          ]
+        },
+        {
+          "week": 3,
+          "theme": "Value and Conversion",
+          "days": [
+            {"day": 15, "weekday": "Monday", "theme": "Set Weekly Intention", "instructions": ["Set the tone for the new week with authority", "What do you plan to do for a productive week?", "Encourage your community to do the same"], "sample_cta": "What's one thing you're committing to this week?", "hook_type_suggested": "contrarian", "content_pillar": "authority", "goal": "engagement"},
+            {"day": 16, "weekday": "Tuesday", "theme": "Free Resource Drop", "instructions": ["Offer a valuable resource or tool (checklist, template, ebook)", "Can be niche-specific or general", "Create a call to action"], "sample_cta": "Would you like me to share the full resource?", "hook_type_suggested": "hard_lesson", "content_pillar": "value", "goal": "conversion"},
+            {"day": 17, "weekday": "Wednesday", "theme": "Testimonial / Throwback", "instructions": ["Share a client testimonial or success story", "OR: Throwback post connecting past, present, and future — reflective"], "sample_cta": "Would you like to see more behind-the-scenes of my journey?", "hook_type_suggested": "milestone", "content_pillar": "social_proof", "goal": "conversion"},
+            {"day": 18, "weekday": "Thursday", "theme": "Soft Promotion", "instructions": ["Promote services/products using content marketing — sell without selling", "Be specific about what you are hoping to achieve", "Collaborate with another creator"], "sample_cta": "If this aligns with what you need right now, feel free to reach out.", "hook_type_suggested": "hard_lesson", "content_pillar": "conversion", "goal": "conversion"},
+            {"day": 19, "weekday": "Friday", "theme": "Resilience + Community Invite", "instructions": ["Establish your resilience — targeted to your expertise", "Be thankful for your progress", "Invite community to upcoming milestone or event"], "sample_cta": "What keeps you going when things get tough?", "hook_type_suggested": "vulnerable", "content_pillar": "resilience", "goal": "community_building"},
+            {"day": 20, "weekday": "Saturday", "theme": "Video Reflection", "instructions": ["Create a short video (30-60 seconds) reflecting on your 21-day journey", "Share key takeaways", "Highlight specific progress made", "Encourage people to start their own journey"], "sample_cta": "What's one takeaway from your own journey this month?", "hook_type_suggested": "milestone", "content_pillar": "social_proof", "goal": "conversion"},
+            {"day": 21, "weekday": "Sunday", "theme": "Gratitude + Celebration", "instructions": ["Express gratitude for followers and community", "Celebrate completing 21 days of consistency", "Reflect on how far you have come"], "sample_cta": "What has this journey taught you?", "hook_type_suggested": "milestone", "content_pillar": "gratitude", "goal": "community_building"}
+          ]
+        }
+      ],
+      "bonus_day": {"day": 22, "weekday": "Monday", "theme": "Achievement Post", "instructions": ["Showcase your progress and achievement", "Use it to create a motivational post", "Encourage community to stop wishing and start doing"], "sample_cta": "What goal are you committing to this month?"}
+    },
+
+    {
+      "month": 2,
+      "title": "Elevation",
+      "subtitle": "For Returning Users",
+      "target_user": "Completed Month 1, returning for deeper growth",
+      "evolution_notes": "All themes from Month 1 are ELEVATED — not repeated. Introductions become evolution stories. Stories become failure/rebuild narratives. Engagement becomes collaboration.",
+      "weeks": [
+        {
+          "week": 1,
+          "theme": "Foundation and Authority (Elevated)",
+          "days": [
+            {"day": 1, "weekday": "Monday", "theme": "Growth Reflection", "instructions": ["Share how your first 21 days changed your visibility, skills, or mindset", "Encourage others by reflecting on your own growth"], "sample_cta": "How did your first challenge shift your mindset or confidence?", "hook_type_suggested": "milestone", "goal": "community_building"},
+            {"day": 2, "weekday": "Tuesday", "theme": "Evolved Professional Journey", "instructions": ["Share how your professional journey has EVOLVED since starting", "Highlight new achievements, lessons, or pivots"], "sample_cta": "What's one major shift in your journey since you started showing up consistently?", "hook_type_suggested": "vulnerable", "goal": "engagement"},
+            {"day": 3, "weekday": "Wednesday", "theme": "Public Failure + Rebuild", "instructions": ["Tell a story about failing publicly or making a tough mistake", "Show how you rebuilt confidence, skill, or reputation"], "sample_cta": "Have you ever had to rebuild after a setback? What helped you rise again?", "hook_type_suggested": "vulnerable", "goal": "community_building"},
+            {"day": 4, "weekday": "Thursday", "theme": "Niche Refinement", "instructions": ["Revisit your niche", "Share one way you have refined or narrowed your expertise", "Explain why that clarity matters"], "sample_cta": "How has your niche or focus become clearer over time?", "hook_type_suggested": "hard_lesson", "goal": "authority"},
+            {"day": 5, "weekday": "Friday", "theme": "Myth vs Truth", "instructions": ["Share a myth vs truth post in your industry", "Bust a common misconception and explain what to do instead"], "sample_cta": "What myth in your field do you strongly disagree with?", "hook_type_suggested": "contrarian", "goal": "engagement"},
+            {"day": 6, "weekday": "Saturday", "theme": "Mentor/Colleague Spotlight", "instructions": ["Highlight a mentor, client, or colleague who shaped your journey", "What did you learn from them?"], "sample_cta": "Who has played a meaningful role in your growth?", "hook_type_suggested": "milestone", "goal": "community_building"},
+            {"day": 7, "weekday": "Sunday", "theme": "Before vs After", "instructions": ["Write reflection: Who I was before vs who I am now", "Tie it to gratitude"], "sample_cta": "How has showing up consistently shaped your identity?", "hook_type_suggested": "vulnerable", "goal": "community_building"}
+          ]
+        },
+        {
+          "week": 2,
+          "theme": "Elevating Conversations and Collaboration",
+          "days": [
+            {"day": 8, "weekday": "Monday", "theme": "Lesson From Network", "instructions": ["Share a lesson learned from your network", "Showcase how one connection or conversation shaped your path"], "sample_cta": "What's a lesson your network recently taught you?", "hook_type_suggested": "in_the_moment", "goal": "engagement"},
+            {"day": 9, "weekday": "Tuesday", "theme": "Educational Framework", "instructions": ["Share an educational framework you use (3 steps, 5 keys, etc.)", "Keep it practical"], "sample_cta": "Would you like a deeper breakdown of this framework?", "hook_type_suggested": "hard_lesson", "goal": "authority"},
+            {"day": 10, "weekday": "Wednesday", "theme": "Contrarian Opinion", "instructions": ["Post a contrarian opinion in your field", "Something you believe that most people disagree with", "Invite respectful debate"], "sample_cta": "What's one opinion you hold that most people push back on?", "hook_type_suggested": "contrarian", "goal": "engagement"},
+            {"day": 11, "weekday": "Thursday", "theme": "Creator Collaboration", "instructions": ["Collaborate with a creator: co-write a post, share their insight with your commentary", "Not just appreciation — active collaboration"], "sample_cta": "Who would you love to collaborate with?", "hook_type_suggested": "milestone", "goal": "community_building"},
+            {"day": 12, "weekday": "Friday", "theme": "Community Resilience", "instructions": ["Resilience story about your COMMUNITY — someone you admire or a lesson watching others"], "sample_cta": "Whose resilience has inspired you recently?", "hook_type_suggested": "vulnerable", "goal": "community_building"},
+            {"day": 13, "weekday": "Saturday", "theme": "One-Word Identity", "instructions": ["Re-introduce yourself through a SINGLE WORD (Connector, Builder, etc.)", "Explain why that word defines you"], "sample_cta": "If you had to choose one word to describe yourself, what would it be?", "hook_type_suggested": "in_the_moment", "goal": "community_building"},
+            {"day": 14, "weekday": "Sunday", "theme": "Engagement Reflection", "instructions": ["Reflect on engagement this week", "Which post sparked the best discussion?", "Thank your community for teaching you"], "sample_cta": "Which conversation this week taught you the most?", "hook_type_suggested": "milestone", "goal": "community_building"}
+          ]
+        },
+        {
+          "week": 3,
+          "theme": "Positioning and Influence",
+          "days": [
+            {"day": 15, "weekday": "Monday", "theme": "Content System Reveal", "instructions": ["Share your content plan or system", "How do you decide what to post? Give your community a peek"], "sample_cta": "What's your current system for planning content?", "hook_type_suggested": "hard_lesson", "goal": "authority"},
+            {"day": 16, "weekday": "Tuesday", "theme": "In-Post Resource", "instructions": ["Release a mini resource DIRECTLY in post (no download)", "Swipe file, 3-step checklist — show generosity"], "sample_cta": "Would you like me to expand this into a full resource?", "hook_type_suggested": "hard_lesson", "goal": "conversion"},
+            {"day": 17, "weekday": "Wednesday", "theme": "Industry Story", "instructions": ["Share a story about your service or industry", "Highlight what makes it valuable and why it matters NOW"], "sample_cta": "What part of this industry interests you most right now?", "hook_type_suggested": "contrarian", "goal": "engagement"},
+            {"day": 18, "weekday": "Thursday", "theme": "Day-In-The-Life Promotion", "instructions": ["Soft-promote expertise by showing a day in the life", "Let people see you in action"], "sample_cta": "Would you like to see more behind-the-scenes?", "hook_type_suggested": "in_the_moment", "goal": "conversion"},
+            {"day": 19, "weekday": "Friday", "theme": "Consistency Struggle", "instructions": ["Share the hardest part of building authority online", "How you stay consistent", "Invite others to share theirs"], "sample_cta": "What's the biggest challenge you face with consistency?", "hook_type_suggested": "vulnerable", "goal": "community_building"},
+            {"day": 20, "weekday": "Saturday", "theme": "Video: 3 Shifts", "instructions": ["Record short video of 3 shifts that changed everything for you"], "sample_cta": "Which shift resonates most with where you are right now?", "hook_type_suggested": "milestone", "goal": "conversion"},
+            {"day": 21, "weekday": "Sunday", "theme": "42-Day Compound Effect", "instructions": ["Reflect on your 42-day journey (two months)", "Show the compound effect of showing up consistently", "Invite others to start their journey"], "sample_cta": "Are you ready to start showing up consistently?", "hook_type_suggested": "milestone", "goal": "conversion"}
+          ]
+        }
+      ]
+    },
+
+    {
+      "month": 3,
+      "title": "Influence",
+      "subtitle": "Thought Leadership and Demand Creation",
+      "target_user": "Completed 2 months, building real authority",
+      "weeks": [
+        {
+          "week": 1,
+          "theme": "Thought Leadership and Depth",
+          "days": [
+            {"day": 1, "weekday": "Monday", "theme": "Posting to Leading", "instructions": ["Share one mindset shift from just posting to leading conversations", "Define what leadership means in your niche", "Encourage audience to stop waiting for permission"], "sample_cta": "If you need clarity in this area, feel free to reach out.", "hook_type_suggested": "contrarian", "goal": "authority"},
+            {"day": 2, "weekday": "Tuesday", "theme": "Deep Educational Value", "instructions": ["Break down a high-level concept in your field", "Teach simply and crisply", "Give one actionable step people can use today"], "sample_cta": "If you want the full framework, send me a message.", "hook_type_suggested": "hard_lesson", "goal": "authority"},
+            {"day": 3, "weekday": "Wednesday", "theme": "The Turning Point", "instructions": ["Share a moment that forced professional evolution", "What happened? How did it change direction?", "Tie lesson back to niche"], "sample_cta": "If you're navigating a transition, I'm happy to help.", "hook_type_suggested": "vulnerable", "goal": "community_building"},
+            {"day": 4, "weekday": "Thursday", "theme": "Authority Claim", "instructions": ["State clearly what you stand for in your industry", "3 bold statements your audience must remember about you", "End with engagement question"], "sample_cta": "If this aligns with your goals, let's connect.", "hook_type_suggested": "contrarian", "goal": "authority"},
+            {"day": 5, "weekday": "Friday", "theme": "Industry Insight", "instructions": ["Share a trend others are ignoring", "Explain why it matters", "Position yourself as someone who sees ahead"], "sample_cta": "If you want to stay ahead of trends like this, send me a message.", "hook_type_suggested": "contrarian", "goal": "authority"},
+            {"day": 6, "weekday": "Saturday", "theme": "Human Story + Value", "instructions": ["Share a personal moment (past or present)", "Show the human side of your grind", "Tie lesson back to content pillars"], "sample_cta": "If you're working through your own journey, reach out.", "hook_type_suggested": "vulnerable", "goal": "community_building"},
+            {"day": 7, "weekday": "Sunday", "theme": "Gratitude + Repositioning", "instructions": ["Share one thing grateful for in career right now", "Reflect on how consistency is shaping your identity", "Set intention for next week"], "sample_cta": "If you're starting your own visibility journey, I can support you.", "hook_type_suggested": "milestone", "goal": "community_building"}
+          ]
+        },
+        {
+          "week": 2,
+          "theme": "Community, Collaboration and Pull Power",
+          "days": [
+            {"day": 8, "weekday": "Monday", "theme": "Community Acknowledgment", "instructions": ["Highlight 3 people who made your journey easier", "Share one lesson from each", "Tag them"], "sample_cta": "If you'd like to collaborate, feel free to reach out.", "hook_type_suggested": "milestone", "goal": "community_building"},
+            {"day": 9, "weekday": "Tuesday", "theme": "Teach a Framework", "instructions": ["Offer a simple framework (3 steps, 5 rules, etc.)", "Something audience can save and use"], "sample_cta": "Comment INTERESTED if you want the full version.", "hook_type_suggested": "hard_lesson", "goal": "authority"},
+            {"day": 10, "weekday": "Wednesday", "theme": "Contrarian View", "instructions": ["State an industry belief you strongly disagree with", "Back it up with logic and experience", "Invite respectful debate"], "sample_cta": "If you want more perspectives like this, let's connect.", "hook_type_suggested": "contrarian", "goal": "engagement"},
+            {"day": 11, "weekday": "Thursday", "theme": "Collaboration Post", "instructions": ["Collaborate with a creator", "Share their content and add your insight", "Co-create a post highlighting both perspectives"], "sample_cta": "If you'd like to collaborate, send me a message.", "hook_type_suggested": "milestone", "goal": "community_building"},
+            {"day": 12, "weekday": "Friday", "theme": "Vulnerability with Purpose", "instructions": ["Share a tough moment from your journey", "Focus on how you rebuilt strength, consistency or clarity", "Show audience what resilience looks like"], "sample_cta": "If you're navigating something similar, feel free to reach out.", "hook_type_suggested": "vulnerable", "goal": "community_building"},
+            {"day": 13, "weekday": "Saturday", "theme": "Elevated Re-Introduction", "instructions": ["Re-introduce through: a single defining sentence, one word, or a powerful identity shift"], "sample_cta": "If my work resonates with you, let's connect.", "hook_type_suggested": "in_the_moment", "goal": "community_building"},
+            {"day": 14, "weekday": "Sunday", "theme": "Reflection and Appreciation", "instructions": ["Reflect on week's engagement", "Mention one post that surprised you", "Thank community for growth"], "sample_cta": "If you're building your own voice, my inbox is open.", "hook_type_suggested": "milestone", "goal": "community_building"}
+          ]
+        },
+        {
+          "week": 3,
+          "theme": "Positioning, Influence and Soft Conversion",
+          "days": [
+            {"day": 15, "weekday": "Monday", "theme": "Visibility Strategy", "instructions": ["Share how you plan your content", "What system helps you stay consistent?", "Encourage community to adopt structure"], "sample_cta": "How do you stay consistent with your content each week?", "hook_type_suggested": "hard_lesson", "goal": "authority"},
+            {"day": 16, "weekday": "Tuesday", "theme": "Mini Resource Drop", "instructions": ["Give a no-download resource directly in post", "5 prompts, 5 mistakes to avoid, mini checklist, simple template", "Show generosity and expertise"], "sample_cta": "If you want the longer version, message me.", "hook_type_suggested": "hard_lesson", "goal": "conversion"},
+            {"day": 17, "weekday": "Wednesday", "theme": "Case Study", "instructions": ["A client outcome, real scenario, or before/after transformation", "Explain what made success possible"], "sample_cta": "If you want similar results, let's talk.", "hook_type_suggested": "milestone", "goal": "conversion"},
+            {"day": 18, "weekday": "Thursday", "theme": "Soft Promotion", "instructions": ["Show yourself in action — behind the scenes", "Share a day in your workflow", "Subtly highlight expertise, service, or offer"], "sample_cta": "If you're interested in working with me, feel free to reach out.", "hook_type_suggested": "in_the_moment", "goal": "conversion"},
+            {"day": 19, "weekday": "Friday", "theme": "Hardest Part of Thought Leadership", "instructions": ["Share one difficult thing about building authority", "Explain how you're overcoming it", "Ask audience about their challenges"], "sample_cta": "What challenges are you currently facing while building your authority?", "hook_type_suggested": "vulnerable", "goal": "engagement"},
+            {"day": 20, "weekday": "Saturday", "theme": "3 Biggest Shifts (Video)", "instructions": ["Record short video highlighting 3 shifts in mindset, skill, or identity", "Inspire others to start their journey"], "sample_cta": "If you're ready for your own shift, let me know.", "hook_type_suggested": "milestone", "goal": "conversion"},
+            {"day": 21, "weekday": "Sunday", "theme": "Journey Reflection", "instructions": ["Reflect on compound effect of showing up", "Highlight doors consistency has opened", "Encourage others to start their journey"], "sample_cta": "Are you ready to start your own visibility journey?", "hook_type_suggested": "milestone", "goal": "conversion"}
+          ]
+        }
+      ],
+      "bonus_day": {"day": 22, "weekday": "Monday", "theme": "Certificate Post", "instructions": ["Share your achievement", "Turn into bold motivational message", "Challenge others to stop waiting and start acting"], "sample_cta": "What are you ready to start building?"}
+    },
+
+    {
+      "month": 4,
+      "title": "Authority to Trust to Demand",
+      "subtitle": "You're not trying to be visible anymore. You're becoming unavoidable.",
+      "target_user": "Completed 3 months, establishing real authority and trust",
+      "weeks": [
+        {
+          "week": 1,
+          "theme": "Identity, Authority and Positioning",
+          "days": [
+            {"day": 1, "weekday": "Monday", "theme": "Identity Lock-In", "instructions": ["Share how your professional identity has changed", "What do people come to you for now?", "What are you known for today that you weren't before?"], "sample_cta": "What do people usually ask you for help with?", "hook_type_suggested": "milestone", "goal": "authority"},
+            {"day": 2, "weekday": "Tuesday", "theme": "Authority Without Noise", "instructions": ["Write about one principle you stand firmly on", "Something you won't compromise on", "Explain why"], "sample_cta": "What's one non-negotiable in your work?", "hook_type_suggested": "contrarian", "goal": "authority"},
+            {"day": 3, "weekday": "Wednesday", "theme": "The Confidence Shift", "instructions": ["Talk about the moment you stopped shrinking professionally", "What changed? What did you decide?"], "sample_cta": "What's one area you're done playing small in?", "hook_type_suggested": "vulnerable", "goal": "engagement"},
+            {"day": 4, "weekday": "Thursday", "theme": "Your POV Post", "instructions": ["Share a strong opinion about your industry", "Not aggressive. Clear. Grounded in experience."], "sample_cta": "Do you agree or see this differently?", "hook_type_suggested": "contrarian", "goal": "engagement"},
+            {"day": 5, "weekday": "Friday", "theme": "Proof Without Bragging", "instructions": ["Share a result, win, feedback, or outcome from consistency", "Let the story speak. No hype."], "sample_cta": "What consistency win are you proud of?", "hook_type_suggested": "milestone", "goal": "authority"},
+            {"day": 6, "weekday": "Saturday", "theme": "Human, Not Polished", "instructions": ["Share something real behind the scenes", "A struggle. A doubt. A learning curve.", "Tie it back to growth."], "sample_cta": "What's something you're figuring out right now?", "hook_type_suggested": "vulnerable", "goal": "community_building"},
+            {"day": 7, "weekday": "Sunday", "theme": "Reflection and Gratitude", "instructions": ["Reflect on how showing up has changed confidence, voice, or opportunities", "Thank community"], "sample_cta": "What has consistency taught you so far?", "hook_type_suggested": "milestone", "goal": "community_building"}
+          ]
+        },
+        {
+          "week": 2,
+          "theme": "Influence, Conversation and Trust",
+          "days": [
+            {"day": 8, "weekday": "Monday", "theme": "Influence Check", "instructions": ["Share one way your thinking has matured professionally", "What do you now see differently?"], "sample_cta": "What belief have you outgrown recently?", "hook_type_suggested": "contrarian", "goal": "engagement"},
+            {"day": 9, "weekday": "Tuesday", "theme": "Teach Simply", "instructions": ["Explain ONE concept from your field like explaining to a friend", "No jargon. No fluff."], "sample_cta": "Should I break this down further?", "hook_type_suggested": "hard_lesson", "goal": "authority"},
+            {"day": 10, "weekday": "Wednesday", "theme": "Ask a Better Question", "instructions": ["Ask a thoughtful question that makes people pause", "Not engagement bait. Real curiosity."], "sample_cta": "Drop your honest thoughts below.", "hook_type_suggested": "in_the_moment", "goal": "engagement"},
+            {"day": 11, "weekday": "Thursday", "theme": "Community Spotlight", "instructions": ["Highlight someone in your network you respect", "Why them? What have you learned?", "Tag them."], "sample_cta": "Who inspires your work right now?", "hook_type_suggested": "milestone", "goal": "community_building"},
+            {"day": 12, "weekday": "Friday", "theme": "Resilience With Perspective", "instructions": ["Share something that tested you professionally", "What it taught you about yourself"], "sample_cta": "What lesson did a tough season teach you?", "hook_type_suggested": "vulnerable", "goal": "community_building"},
+            {"day": 13, "weekday": "Saturday", "theme": "Reintroduce Through Impact", "instructions": ["Reintroduce yourself through IMPACT, not titles", "Who you help. Why it matters."], "sample_cta": "What kind of content do you want to see more of from me?", "hook_type_suggested": "in_the_moment", "goal": "community_building"},
+            {"day": 14, "weekday": "Sunday", "theme": "Weekly Reflection", "instructions": ["Reflect on conversations, comments, or DMs that stood out", "Thank audience"], "sample_cta": "What was your biggest takeaway this week?", "hook_type_suggested": "milestone", "goal": "community_building"}
+          ]
+        },
+        {
+          "week": 3,
+          "theme": "Demand, Direction and Soft Conversion",
+          "days": [
+            {"day": 15, "weekday": "Monday", "theme": "Direction Post", "instructions": ["Share what you're intentionally building next", "Not vague. Not loud. Clear."], "sample_cta": "What are you focused on building right now?", "hook_type_suggested": "milestone", "goal": "authority"},
+            {"day": 16, "weekday": "Tuesday", "theme": "Give Value Freely", "instructions": ["Drop a mini framework, checklist, or lesson directly in the post", "No downloads."], "sample_cta": "Would you like a deeper version of this?", "hook_type_suggested": "hard_lesson", "goal": "conversion"},
+            {"day": 17, "weekday": "Wednesday", "theme": "Case or Example", "instructions": ["Share a real scenario — your work, journey, or industry", "Explain what worked and why"], "sample_cta": "Does this reflect what you're seeing too?", "hook_type_suggested": "hard_lesson", "goal": "conversion"},
+            {"day": 18, "weekday": "Thursday", "theme": "Soft Visibility", "instructions": ["Show a day-in-the-life moment", "Working. Learning. Creating. Let people see you."], "sample_cta": "Want more behind-the-scenes posts like this?", "hook_type_suggested": "in_the_moment", "goal": "conversion"},
+            {"day": 19, "weekday": "Friday", "theme": "The Hard Truth", "instructions": ["Share the hardest part of building authority or consistency", "How you're handling it"], "sample_cta": "What's been hardest for you?", "hook_type_suggested": "vulnerable", "goal": "engagement"},
+            {"day": 20, "weekday": "Saturday", "theme": "The Shift Post", "instructions": ["Share 3 shifts this month has unlocked: Mindset, Confidence, Clarity"], "sample_cta": "Which shift are you working toward right now?", "hook_type_suggested": "milestone", "goal": "conversion"},
+            {"day": 21, "weekday": "Sunday", "theme": "Invitation Energy", "instructions": ["Reflect on journey so far", "Speak to the person watching silently", "Invite them to take their own step"], "sample_cta": "If you're ready to grow your business, start today.", "hook_type_suggested": "vulnerable", "goal": "conversion"}
+          ]
+        }
+      ],
+      "bonus_day": {"day": 22, "weekday": "Monday", "theme": "The I'm Not Guessing Anymore Post", "instructions": ["Talk about how structure changed everything", "No more random posting. No more hoping."], "sample_cta": "What are you ready to stop guessing about?"}
+    }
+  ]
+}
